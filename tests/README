@@ -32,8 +32,9 @@ Patch Protein  - Cofactor: SerR
 Patch Cofactor - Ligand  : CotB2, AS, BPPS
 
 Consensus restraints : AbyU
-MCS restraints (seq) : BPPS
+MCS restraints (seq) : BPPS, CotB2
 MCS restraints (seed): LepI (from experiment)
 User-restraints      : LepI
+Exclude atoms from MCS: CotB2
 
 Ligands as CSV       : SerR
