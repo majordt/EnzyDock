@@ -1,107 +1,110 @@
-ATOM      1  C1  LIG     1       0.905   1.210   1.232  0.00  0.00           C  
-ATOM      2  C2  LIG     1      -0.137   0.725   2.234  0.00  0.00           C  
-ATOM      3  C3  LIG     1       0.168   1.076   3.699  0.00  0.00           C  
-ATOM      4  C4  LIG     1      -0.999   0.355   4.376  0.00  0.00           C  
-ATOM      5  C5  LIG     1      -0.764  -1.052   3.838  0.00  0.00           C  
-ATOM      6  C6  LIG     1      -0.387  -0.781   2.361  0.00  0.00           C  
-ATOM      7  C7  LIG     1      -0.305  -1.925   1.372  0.00  0.00           C  
-ATOM      8  C8  LIG     1      -0.990  -2.024   0.233  0.00  0.00           C  
-ATOM      9  C9  LIG     1      -1.129  -0.933  -0.856  0.00  0.00           C  
-ATOM     10  C10 LIG     1       0.232  -0.179  -1.061  0.00  0.00           C  
-ATOM     11  C11 LIG     1       0.319   1.183  -0.212  0.00  0.00           C  
-ATOM     12  C12 LIG     1       1.043   2.108  -1.165  0.00  0.00           C  
-ATOM     13  C13 LIG     1       0.160   1.838  -2.410  0.00  0.00           C  
-ATOM     14  C14 LIG     1       0.450   0.375  -2.504  0.00  0.00           C  
-ATOM     15  C15 LIG     1      -0.325  -0.424  -3.569  0.00  0.00           C  
-ATOM     16  C16 LIG     1       0.132  -1.894  -3.540  0.00  0.00           C  
-ATOM     17  C17 LIG     1      -0.047   0.173  -4.961  0.00  0.00           C  
-ATOM     18  C18 LIG     1      -1.107   1.754  -0.105  0.00  0.00           C  
-ATOM     19  C19 LIG     1       0.634  -3.092   1.732  0.00  0.00           C  
-ATOM     20  C20 LIG     1       1.522   0.504   4.161  0.00  0.00           C  
-ATOM     21  H2  LIG     1       0.182   2.131   3.879  0.00  0.00           H  
-ATOM     22  H6  LIG     1      -1.048   1.209   1.949  0.00  0.00           H  
-ATOM     23  H10 LIG     1       1.007  -0.900  -0.907  0.00  0.00           H  
-ATOM     24  H11 LIG     1       1.821   0.662   1.301  0.00  0.00           H  
-ATOM     25  H12 LIG     1       1.083   2.239   1.465  0.00  0.00           H  
-ATOM     26  H14 LIG     1       1.496   0.331  -2.727  0.00  0.00           H  
-ATOM     27  H41 LIG     1      -1.926   0.761   4.026  0.00  0.00           H  
-ATOM     28  H42 LIG     1      -1.002   0.403   5.445  0.00  0.00           H  
-ATOM     29  H51 LIG     1      -1.598  -1.710   3.967  0.00  0.00           H  
-ATOM     30  H52 LIG     1       0.083  -1.477   4.335  0.00  0.00           H  
-ATOM     31  H81 LIG     1      -1.447  -2.969   0.024  0.00  0.00           H  
-ATOM     32  H82 LIG     1      -1.373  -0.372  -3.361  0.00  0.00           H  
-ATOM     33  H91 LIG     1      -1.923  -0.240  -0.671  0.00  0.00           H  
-ATOM     34  H92 LIG     1      -1.328  -1.478  -1.755  0.00  0.00           H  
-ATOM     35 H121 LIG     1       2.065   1.833  -1.323  0.00  0.00           H  
-ATOM     36 H122 LIG     1       1.030   3.129  -0.845  0.00  0.00           H  
-ATOM     37 H131 LIG     1       0.450   2.382  -3.284  0.00  0.00           H  
-ATOM     38 H132 LIG     1      -0.871   2.053  -2.225  0.00  0.00           H  
-ATOM     39 H161 LIG     1      -0.406  -2.449  -4.279  0.00  0.00           H  
-ATOM     40 H162 LIG     1      -0.061  -2.308  -2.572  0.00  0.00           H  
-ATOM     41 H163 LIG     1       1.180  -1.946  -3.748  0.00  0.00           H  
-ATOM     42 H171 LIG     1      -0.364   1.194  -4.981  0.00  0.00           H  
-ATOM     43 H172 LIG     1      -0.585  -0.383  -5.701  0.00  0.00           H  
-ATOM     44 H173 LIG     1       1.001   0.121  -5.169  0.00  0.00           H  
-ATOM     45 H181 LIG     1      -1.070   2.727   0.336  0.00  0.00           H  
-ATOM     46 H182 LIG     1      -1.705   1.108   0.504  0.00  0.00           H  
-ATOM     47 H183 LIG     1      -1.538   1.822  -1.082  0.00  0.00           H  
-ATOM     48 H191 LIG     1       1.454  -2.725   2.312  0.00  0.00           H  
-ATOM     49 H192 LIG     1       1.005  -3.541   0.834  0.00  0.00           H  
-ATOM     50 H193 LIG     1       0.095  -3.822   2.299  0.00  0.00           H  
-ATOM     51 H201 LIG     1       2.312   0.967   3.608  0.00  0.00           H  
-ATOM     52 H202 LIG     1       1.539  -0.552   3.991  0.00  0.00           H  
-ATOM     53 H203 LIG     1       1.654   0.700   5.205  0.00  0.00           H  
-CONECT    1    2   11   24   25
-CONECT    2    1    3    6   22
-CONECT    3    2    4   20   21
-CONECT    4    3    5   27   28
-CONECT    5    4    6   29   30
-CONECT    6    2    5    7
-CONECT    7    6    8   19
-CONECT    8    7    9   31
-CONECT    9    8   10   33   34
-CONECT   10    9   11   14   23
-CONECT   11    1   10   12   18
-CONECT   12   11   13   35   36
-CONECT   13   12   14   37   38
-CONECT   14   10   13   15   26
-CONECT   15   14   16   17   32
-CONECT   16   15   39   40   41
-CONECT   17   15   42   43   44
-CONECT   18   11   45   46   47
-CONECT   19    7   48   49   50
-CONECT   20    3   51   52   53
-CONECT   21    3
-CONECT   22    2
-CONECT   23   10
-CONECT   24    1
-CONECT   25    1
-CONECT   26   14
-CONECT   27    4
-CONECT   28    4
-CONECT   29    5
-CONECT   30    5
-CONECT   31    8
-CONECT   32   15
-CONECT   33    9
-CONECT   34    9
-CONECT   35   12
-CONECT   36   12
-CONECT   37   13
-CONECT   38   13
-CONECT   39   16
-CONECT   40   16
-CONECT   41   16
-CONECT   42   17
-CONECT   43   17
-CONECT   44   17
-CONECT   45   18
-CONECT   46   18
-CONECT   47   18
-CONECT   48   19
-CONECT   49   19
-CONECT   50   19
-CONECT   51   20
-CONECT   52   20
-CONECT   53   20
+COMPND    /home/qnt/jishnunsj/workspace/rxnnet/rxnnet_github/Tree/Tree03/Results/cotb2_new/2026-08-12_23-02-47/set2/cc_parameters/ligand_6.xyz 
+AUTHOR    GENERATED BY OPEN BABEL 3.1.0
+ATOM      1  C1  LIG A   1       1.701  -0.284   3.805  1.00  0.00           C  
+ATOM      2  C2  LIG A   1       0.654   0.256   2.852  1.00  0.00           C  
+ATOM      3  C3  LIG A   1      -0.461  -0.473   2.667  1.00  0.00           C  
+ATOM      4  C4  LIG A   1      -1.563  -0.230   1.682  1.00  0.00           C  
+ATOM      5  C5  LIG A   1      -1.040  -0.600   0.292  1.00  0.00           C  
+ATOM      6  C6  LIG A   1      -1.625  -1.815  -0.483  1.00  0.00           C  
+ATOM      7  C7  LIG A   1      -2.856  -2.559   0.072  1.00  0.00           C  
+ATOM      8  C8  LIG A   1      -3.010  -3.924  -0.612  1.00  0.00           C  
+ATOM      9  C9  LIG A   1      -4.169  -1.785  -0.034  1.00  0.00           C  
+ATOM     10  C10 LIG A   1      -1.711  -1.348  -1.945  1.00  0.00           C  
+ATOM     11  C11 LIG A   1      -0.712  -0.195  -2.036  1.00  0.00           C  
+ATOM     12  C12 LIG A   1      -0.891   0.572  -0.704  1.00  0.00           C  
+ATOM     13  C13 LIG A   1      -2.131   1.482  -0.831  1.00  0.00           C  
+ATOM     14  C14 LIG A   1       0.376   1.415  -0.390  1.00  0.00           C  
+ATOM     15  C15 LIG A   1       0.407   2.179   0.956  1.00  0.00           C  
+ATOM     16  C16 LIG A   1       0.980   1.520   2.207  1.00  0.00           C  
+ATOM     17  C17 LIG A   1       1.748   2.544   3.015  1.00  0.00           C  
+ATOM     18  C18 LIG A   1       1.476   3.862   2.307  1.00  0.00           C  
+ATOM     19  C19 LIG A   1       1.281   3.465   0.846  1.00  0.00           C  
+ATOM     20  C20 LIG A   1       2.633   3.282   0.145  1.00  0.00           C  
+ATOM     21  H21 LIG A   1       2.686  -0.300   3.325  1.00  0.00           H  
+ATOM     22  H22 LIG A   1       1.486  -1.311   4.122  1.00  0.00           H  
+ATOM     23  H23 LIG A   1       1.760   0.328   4.711  1.00  0.00           H  
+ATOM     24  H24 LIG A   1      -0.572  -1.404   3.224  1.00  0.00           H  
+ATOM     25  H25 LIG A   1      -1.907   0.803   1.764  1.00  0.00           H  
+ATOM     26  H26 LIG A   1      -2.419  -0.833   1.989  1.00  0.00           H  
+ATOM     27  H27 LIG A   1       0.001  -0.940   0.439  1.00  0.00           H  
+ATOM     28  H28 LIG A   1      -0.818  -2.566  -0.465  1.00  0.00           H  
+ATOM     29  H29 LIG A   1      -2.674  -2.776   1.132  1.00  0.00           H  
+ATOM     30  H30 LIG A   1      -2.104  -4.527  -0.495  1.00  0.00           H  
+ATOM     31  H31 LIG A   1      -3.840  -4.486  -0.170  1.00  0.00           H  
+ATOM     32  H32 LIG A   1      -3.212  -3.816  -1.683  1.00  0.00           H  
+ATOM     33  H33 LIG A   1      -4.964  -2.311   0.507  1.00  0.00           H  
+ATOM     34  H34 LIG A   1      -4.088  -0.784   0.397  1.00  0.00           H  
+ATOM     35  H35 LIG A   1      -4.500  -1.682  -1.072  1.00  0.00           H  
+ATOM     36  H36 LIG A   1      -2.711  -0.995  -2.210  1.00  0.00           H  
+ATOM     37  H37 LIG A   1      -1.454  -2.151  -2.644  1.00  0.00           H  
+ATOM     38  H38 LIG A   1      -0.892   0.429  -2.918  1.00  0.00           H  
+ATOM     39  H39 LIG A   1       0.304  -0.602  -2.120  1.00  0.00           H  
+ATOM     40  H40 LIG A   1      -2.331   2.066   0.071  1.00  0.00           H  
+ATOM     41  H41 LIG A   1      -3.041   0.912  -1.041  1.00  0.00           H  
+ATOM     42  H42 LIG A   1      -2.000   2.199  -1.650  1.00  0.00           H  
+ATOM     43  H43 LIG A   1       0.465   2.143  -1.209  1.00  0.00           H  
+ATOM     44  H44 LIG A   1       1.269   0.779  -0.456  1.00  0.00           H  
+ATOM     45  H45 LIG A   1      -0.600   2.526   1.210  1.00  0.00           H  
+ATOM     46  H46 LIG A   1       1.414   2.601   4.056  1.00  0.00           H  
+ATOM     47  H47 LIG A   1       2.818   2.310   2.999  1.00  0.00           H  
+ATOM     48  H48 LIG A   1       0.554   4.312   2.698  1.00  0.00           H  
+ATOM     49  H49 LIG A   1       2.285   4.584   2.457  1.00  0.00           H  
+ATOM     50  H50 LIG A   1       0.728   4.251   0.318  1.00  0.00           H  
+ATOM     51  H51 LIG A   1       2.502   3.105  -0.927  1.00  0.00           H  
+ATOM     52  H52 LIG A   1       3.205   2.443   0.554  1.00  0.00           H  
+ATOM     53  H53 LIG A   1       3.243   4.186   0.248  1.00  0.00           H  
+CONECT    1   22   23    2   21                                       
+CONECT    2    1    3    3   16                                       
+CONECT    3    2    2   24    4                                       
+CONECT    4   25   26    3    5                                       
+CONECT    5   27    4    6   12                                       
+CONECT    6   28    7    5   10                                       
+CONECT    7    6   29    8    9                                       
+CONECT    8   30   31    7   32                                       
+CONECT    9    7   34   33   35                                       
+CONECT   10    6   11   36   37                                       
+CONECT   11   10   12   38   39                                       
+CONECT   12   11   13   14    5                                       
+CONECT   13   12   40   41   42                                       
+CONECT   14   12   15   43   44                                       
+CONECT   15   14   45   16   19                                       
+CONECT   16   15    2   17                                            
+CONECT   17   16   46   18   47                                       
+CONECT   18   49   48   17   19                                       
+CONECT   19   50   15   18   20                                       
+CONECT   20   53   52   19   51                                       
+CONECT   21    1                                                      
+CONECT   22    1                                                      
+CONECT   23    1                                                      
+CONECT   24    3                                                      
+CONECT   25    4                                                      
+CONECT   26    4                                                      
+CONECT   27    5                                                      
+CONECT   28    6                                                      
+CONECT   29    7                                                      
+CONECT   30    8                                                      
+CONECT   31    8                                                      
+CONECT   32    8                                                      
+CONECT   33    9                                                      
+CONECT   34    9                                                      
+CONECT   35    9                                                      
+CONECT   36   10                                                      
+CONECT   37   10                                                      
+CONECT   38   11                                                      
+CONECT   39   11                                                      
+CONECT   40   13                                                      
+CONECT   41   13                                                      
+CONECT   42   13                                                      
+CONECT   43   14                                                      
+CONECT   44   14                                                      
+CONECT   45   15                                                      
+CONECT   46   17                                                      
+CONECT   47   17                                                      
+CONECT   48   18                                                      
+CONECT   49   18                                                      
+CONECT   50   19                                                      
+CONECT   51   20                                                      
+CONECT   52   20                                                      
+CONECT   53   20                                                      
+MASTER        0    0    0    0    0    0    0    0   53    0   53    0
 END
