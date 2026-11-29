@@ -8,21 +8,21 @@
 ! BOMBLEVEL - The bomlev for the current run of the program
 set bomblevel 0
 set silent true ! false
-
-set charmmgui false
-
+set charmmgui false! if true, reads psf-crd
+! Set fulltoppar true if non regular amino-acids / components
+set fulltoppar false
 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 ! Enzyme details
 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 
 ! PROTEINNAME - The name of the protein PDB or CRD, i.e. the 
-! name of the protein. Must correspond to input file names.
-set proteinname cotb2
+! name of the potein. Must correspond to input file names.
+set proteinname 6ggi
 
 ! RUNID - The name of the run. Only used for output files.
 set runid @proj
 
-! Number of segments/units of the protein
+! Number of segments/units of the potein
 set proteinunit 1
 set proteinname1 @proteinname_1 ! Name of protein pdb file
 
@@ -49,7 +49,7 @@ set disulf    0   ! If 0 the remaining variables are ignored
 ! named using the convention ligand_[ligand_number], i.e. 
 ! ligand_1.rtf and ligand_1.prm. If set to greater than 1 performs 
 ! consensus docking, if 1 performs normal docking. 
-set numligands 9 ! 8
+set numligands 10
 
 ! Prepare ligands parameters and PDB file
 ! If set to true it will read csv file that located in the pdb directory
@@ -64,8 +64,7 @@ set prepare_ligands false
 ! F.ex. in CotB2 substrate is connected to PP, but 6 intermediates and
 ! final product are not. Then numligands=8, and lastinter=7, and substrate
 ! is defined as last ligand (i.e. ligand_8)
-!set lastinter @numligands
-calc lastinter @numligands - 2 !1
+calc lastinter @numligands
 
 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 ! Cofactor details
@@ -75,7 +74,7 @@ calc lastinter @numligands - 2 !1
 ! Set to 0 if no cofactor
 !set cofactor true 
 set numcofactor 2
-set cofact1 pop   ! Name must match resname
+set cofact1 pop
 set cofact2 mg
 
 ! If patching between protein and cofactor (patches and patch files must be included by user!)
@@ -88,11 +87,11 @@ set patch_lig_cofact true
 ! Water and cofactor force constants
 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 
-! Force constant for restraining cofactors
+! Force contant for restarining cofactors
 set kcf 500.0
 
-! Force constant for restraining waters
-set kwat 50.0 ! 
+! Force contant for restarining waters
+set kwat 500.0
 
 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 ! Flexible & covalent docking details
@@ -135,31 +134,29 @@ set numflex1 0
 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 ! The following options relate to ligand MD-SA/MC-SA before docking
 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-! MKCONFS - If true, perform MD-SA and MC SA to produce multiple 
-! conformations. Then cluster them by torsionals.
-! This value sets and overrides maxit defined below.
-! If mkconfs is true, then maxit will be set automatically
+! MKCONFS - If true, perform MD-SA and MC-SA to produce multiple 
+! conformations. Then cluster them by torsions.
 set mkconfs true
 
 ! MAXCONF - Number of conformations to produce before clustering
-set maxconf 500 ! RS - for short test 10
+set maxconf 300 ! RS - for short test !100
 
 ! VACCLUSTERWIDTH - Between 0.0 and 1.0:
-! Threshold for TFD clustering of conformers
+! Treshhold for TFD clustering of conformers
 set vacclusterwidth 0.2 ! RS - for short test ! 0.2
 
 !!! MD-SA options
-! MAXLIGMDTEMP - If mkconfs=true, highest temperature in MD-SA
+! MAXLIGMDTEMP - If mkconfs=true, highest tempertue in MD-SA
 set maxligmdtemp 800.0
 
-! MINLIGMDTEMP - If mkconfs=true, lowest temperature in MD-SA
+! MINLIGMDTEMP - If mkconfs=true, lowest tempertue in MD-SA
 set minligmdtemp 300.0
 
 ! LIGMDSTEPS - If mkconfs=true, the number of MD steps used to prepare ligand
-set ligmdsteps 10000 ! RS - for short test 1000
+set ligmdsteps 10000 ! RS - for short test ! 10000
 
 ! LIGMDYCLES - Number of annealing heating and cooling steps
-set ligmdycles 5
+set ligmdcycles 5
 
 ! LIGTIMESTEP - The time step used in SAMD
 set ligtimestep 0.001
@@ -167,19 +164,24 @@ set ligtimestep 0.001
 !!! MC-SA options
 ! MAXLIGMCTEMP - The maximum random temperature for the high
 ! temp MC in the ligand preparation process
-! If mkconfs=true, highest temperature in MC-SA
+! If mkconfs=true, highest tempertue in MC-SA
 set maxligmctemp 800.0 ! 600.0 !800.0
 
 ! MINLIGMCTEMP - The minimum random temperature for the high
 ! temp MC in the ligand preparation process
-! If mkconfs=true, lowest temperature in MC-SA
+! If mkconfs=true, lowest tempertue in MC-SA
 set minligmctemp 300.0 !100.0 !300.0
 
 ! LIGMCSTEPS - The number of MC steps used to prepare ligand
-set ligmcsteps 10000 ! RS - for short test 1000
+set ligmcsteps 10000 ! RS - for short test ! 10000 !1000
 
 ! LIGMCYCLES - Number of annealing heating and cooling steps
-set ligmcycles 5
+set ligmccycles 5
+
+! MC Basin Hopping option
+! Number of MC steps is ligmcsteps
+set ligmctemp   300.0  ! For all MC docking
+set lig_bh_nsteps 10
 
 ! The below are used for energy, minimization, and nbond statements
 set ligctnb  999.0
@@ -187,7 +189,6 @@ set ligctfnb 998.0
 set ligctonb 996.0
 set ligeps 1.0         ! Dielectric constant in classical calc.
 set ligdielec cdie     ! rdie or cdie
-
 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 ! The following options relate to protein:ligand MD
 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
@@ -201,19 +202,19 @@ set timestep 0.001
 
 ! NUMHEATSTEPS - The number of heating steps the samd
 ! dynamics should take
-set numheatsteps 5000
+set numheatsteps 2500
 
 ! HEATTEMP - The heating temperature of the samd
 ! dynamics 
-set heattemp 800.0
+set maxmdtemp 600.0
 
 ! NUMCOOLSTEPS - The number of cooling steps that samd 
 ! dynamics should take 
-set numcoolsteps 10000
+set numcoolsteps 5000
 
 ! COOLTEMP - The cooling temperature of the samd 
 ! dynamics
-set cooltemp 100.0
+set minmdtemp 100.0
 
 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 ! End MD options
@@ -226,16 +227,21 @@ set cooltemp 100.0
 ! MC is always used for covalent docking. 
 ! MC is used for standard docking if requested. 
 ! to all docking.
-set mcflag    true  ! For standard docking
-set mcsteps 100000 ! RS - for short test 1000
+set mcflag   true   ! For standard docking
+set mcsteps  10000   ! RS - for short test !100000  ! For all MC docking
 set mctemp   300.0  ! For all MC docking
 set mcmin    false  ! Use lowest energy, instead of final MC structure (not in annealing)
 ! If MC annealing (not compatible with mcmin)
 set mcsa true
-set mchtemp  600.0  ! High MC docking (in annealing)
-set mcltemp  100.0  ! Low MC temperature (in annealing)
-set mcycles      5  ! Number of annealing heating and cooling steps
-set smartmc   true  ! Allow concerted torsional MC and skip SAMD if no flexible ring 
+set maxmctemp  600.0  ! High MC docking (in annealing)
+set minmctemp  100.0  ! Low MC temperature (in annealing)
+set mccycles      5  ! Number of annealing heating and cooling steps
+! If MC Basin Hopping (not compatible with  MC annealing)
+! The number of MC steps are 'mcsteps', temperature is 'mctemp'
+set basin_hopping true
+set bh_nsteps 20     ! Number of minimization steps after each MC step (prior to Metropolis)
+! Relevant for all MC
+set smartmc   true  ! Allows concerted dihedral MC moves
 
 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 ! End MC options
@@ -247,9 +253,9 @@ set smartmc   true  ! Allow concerted torsional MC and skip SAMD if no flexible 
 
 ! Number of minimization steps: general, full MM (rigid protein
 ! but no grid), QM (rigid protein but no grid)
-set mstep 500
-set mmstep 500
-set qmstep 10 ! RS: short test 30
+set mstep 100
+set mmstep 100
+set qmstep 50 ! RS: short test 50
 calc mprint @mstep/10
 calc mmprint @mmstep/10
 calc qmprint @qmstep/10
@@ -258,7 +264,7 @@ if @silent .eq. true then
   set mmprint @mmstep
   set qmprint @qmstep
 endif
-set minradius 0.0 ! RS - not sure if needed. Optimize residues within minradius
+set minradius 0.5 ! RS - not sure if needed
 
 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 ! End minimization options
@@ -269,11 +275,11 @@ set minradius 0.0 ! RS - not sure if needed. Optimize residues within minradius
 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 
 ! MAXIT - The maximum number of iteration per ligand 
-set maxit 1 ! RS - short test. 
+set maxit 1 ! RS - short test !10
 
 ! MAXMIT - The number of microiterations per ligand
 ! Total number of docking cycles is maxit*maxmit
-set maxmit 25 ! RS - short test 2
+set maxmit 10 ! RS - short test !10
 
 ! Max rotation angle
 set maxrotangle 360 
@@ -281,11 +287,31 @@ set maxrotangle 360
 ! HARMFORCE - The force constant to use for consensus docking in the 
 ! cons harm command. Consensus atoms must be defined in 
 ! consensus_docking.str 
-!set harmforce 0.00
+set harmforce 5.00 ! 30.00
 ! RS: consensus docking is called with 'mass' keyword, so the force is
 ! multiplied by atomic mass of relevant atom. For carbon: 12.011
-set cons_docking false
-calc harmforce = 0.00 / 12.011 ! for actual force of 0.00
+!calc harmforce = 0.00 / 12.011 ! for actual force of 0.00
+
+! Consensus Docking Options (User definse matcing atom names)
+set cons_docking false !true
+
+! Fingerprint Docking Options
+set fp_docking true ! default: false
+! fpknownorder - if false: reorder ligands to maximize number of common atoms
+set fpknownorder true ! false
+! fpmode:
+!    seed: compare all to the first ligand
+!    seq: compare each ligand to the previous ligand
+set fpmode seq ! seed
+! fromexp - if true align liands to ligand_0 that is not redocked
+! (should be the crystal structure position)
+set fromexp true ! false
+! fpseed when reorder ligands the user can select the first ligand
+set fpseed 1 ! 0 for auto-detection if fromexp==False
+! anyele - if False, check elements when comparing
+!          if True, match any heavy atom with each other
+set anyele False ! True to match any heavy atom with each other.
+! End of Fingerprint Docking Options
 
 ! USEQMMM - Whether or not the current computation should use 
 ! QM/MM for the ligand or not 
@@ -293,31 +319,30 @@ set qmmm false
 
 ! CHARGE - The charge on the ligand (use for QMMM)
 ! Since different ligands have different charges, must specify for all ligands
-!set qmcharge1 1    ! ligand
-!set qmcharge2 1    ! ligand
-!set qmcharge3 1    ! ligand
-!set qmcharge4 1    ! ligand
-!set qmcharge5 1    ! ligand
-!set qmcharge6 1    ! ligand
-!set qmcharge7 1    ! ligand
-!set qmcharge8 1    ! ligand
-!set qmcharge9 0    ! ligand
-set npqchem 4      ! # of cores to use with Q-Chem
+set qmcharge1  1   ! 2-bornyl cation
+set qmcharge2  1
+set qmcharge3  1
+set qmcharge4  1
+set qmcharge5  1
+set qmcharge6  1
+set qmcharge7  1
+set qmcharge8  0
+set npqchem 32      ! # of cores to use with Q-Chem
 
 ! Whether or not the current computation should use implicit solvation or not
 ! GBSW or PBEQ (not both)
 set isolv false
 set gbsw  false
-set pbeq false
+set pbeq  false
 
 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 ! Cutoff, grid etc
 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 
 ! The below are used for energy, minimization, and nbond statements
-set ctnb  15.0 ! 
-set ctfnb 14.0 ! 
-set ctonb 12.0 ! 
+set ctnb  15.0
+set ctfnb 14.0
+set ctonb 12.0
 set eps 3.0         ! Dielectric constant in classical calc.
 set grideps 3.0     ! Dielectric constant in grid calculation
 set dielec rdie     ! rdie or cdie
@@ -344,17 +369,19 @@ set gridone false
 
 ! deltagrid - Spacing between neighboring points on the potential 
 ! energy grid.
-set deltagrid 0.25 ! RS - short test 0.5
+set deltagrid 0.25 ! RS - short test !0.1
 
 ! The below are used for defining the grid location, these must be changed
 ! for each different protein! If not defined, defaults to geometric center
 ! of first ligand.
-!set bsitex = -20.918
-!set bsitey =  -6.775
-!set bsitez = -26.204
-set gridsize = 25.0 !  
+set bsitex = 0.1413605
+set bsitey = -1.58502071 
+set bsitez = -1.14374115
+set gridsize = 25.0 
 
-set gridname @runid_@gridsize_@deltagrid_@flexibledocking_@flexibleback_grid
+
+
+set gridname @proteinname_@gridsize_@deltagrid_@flexibledocking_@flexibleback_grid
 
 ! Max translation (x,y,z) of ligand in active site
 ! Since grid size if 2*gridsize, maxtrans can be 
